@@ -119,7 +119,7 @@ const projectData = {
     },
 
       {
-      client: "Nippon Koei India PVT,Ltd",//pending comapny name
+      client: "Arcadis IBI GROUP INDIA PRIVATE LIMITED",//done
       location: "Traffic Survey on highway sections of Barwa Adda Expressway and Moradabad Bareilly Expressway sections in state of West Bengal and Uttar Pradesh.",
       type: "OD + Video Count + LDC +TMC +RP +Truck User",
       date: "Mar 2026",
