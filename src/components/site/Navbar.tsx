@@ -33,13 +33,13 @@ const Navbar = () => {
     >
       <nav className="container flex items-center justify-between h-16 md:h-20">
         <a href="#home" className="flex items-center gap-2">
-<img src={logo} alt="MR Engg Solution logo" className="h-[70px] w-[120px] md:h-[100px] md:w-[180px] object-contain" style={{ position: "absolute" }}/>
-          <span className="hidden sm:block font-bold text-brand-navy leading-tight" style={{ marginLeft: "150px",fontSize: "26px", }}>
-             Engineering <br />
+        <img src={logo} alt="MR Engg Solution logo" className="absolute  h-[70px] w-[120px] md:h-[100px] md:w-[180px] object-contain postion:"/> 
+               <span className="sm:block font-bold text-brand-navy leading-tight  ml-[100%] text-[17px] sm:ml-[103%] sm:text-[24px]" >
+               Engineering <br />
             <span className="font-bold text-brand-navy">Solutions </span>
           </span>
         </a>
-        <ul className="hidden lg:flex items-center gap-8">
+        <ul className="hidden xl:flex items-center gap-8">
           {links.map((l) => (
             <li key={l.href}>
               <a
@@ -53,7 +53,7 @@ const Navbar = () => {
         </ul>
         <a
           href="#contact"
-          className="hidden lg:inline-flex items-center px-5 py-2.5 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-elegant hover:scale-105 transition-transform"
+          className="hidden xl:inline-flex items-center px-5 py-2.5 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-elegant hover:scale-105 transition-transform"
         >
           Get a Quote
         </a>
@@ -61,7 +61,7 @@ const Navbar = () => {
           aria-label="Toggle menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="lg:hidden p-2 rounded-md text-brand-navy hover:bg-secondary"
+          className="xl:hidden p-2 rounded-md text-brand-navy hover:bg-secondary"
         >
           {open ? <X size={24} /> : <Menu size={24} />}
         </button>
