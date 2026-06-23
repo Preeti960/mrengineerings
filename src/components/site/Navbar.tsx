@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/mr-logo.png";
+import logo from "@/assets/navbar-logo.png";
 import { cn } from "@/lib/utils";
 
 const links = [
@@ -33,10 +33,10 @@ const Navbar = () => {
     >
       <nav className="container flex items-center justify-between h-16 md:h-20">
         <a href="#home" className="flex items-center gap-2">
-          <img src={logo} alt="MR Engg Solution logo" className="h-10 md:h-12 w-auto" />
-          <span className="hidden sm:block font-bold text-brand-navy leading-tight">
-            MR Engineering<br />
-            <span className="text-xs font-medium text-muted-foreground">Engineering Solutions</span>
+<img src={logo} alt="MR Engg Solution logo" className="h-[70px] w-[120px] md:h-[100px] md:w-[180px] object-contain" style={{ position: "absolute" }}/>
+          <span className="hidden sm:block font-bold text-brand-navy leading-tight" style={{ marginLeft: "150px",fontSize: "26px", }}>
+             Engineering <br />
+            <span className="font-bold text-brand-navy">Solutions </span>
           </span>
         </a>
         <ul className="hidden lg:flex items-center gap-8">
