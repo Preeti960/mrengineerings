@@ -18,7 +18,7 @@ const Hero = () => (
           Trusted by CRISIL, NCRTC, Knight Frank & more
         </span>
         <h1 className="reveal text-4xl sm:text-5xl lg:text-7xl font-extrabold leading-[1.05] mb-6">
-          MR Engineering Solution
+          MR Engineering Solutions
           <span className="block text-2xl sm:text-3xl lg:text-4xl font-semibold mt-4 text-white/90">
             Professional Traffic Survey & Infrastructure Data Solutions
           </span>
